@@ -34,13 +34,7 @@ The following breakdown shows how each section of this lab contributes to the ov
 - Synthesize async_fifo: 1 point
 
 ## Genus start
-As we did on the first lab we will source the config_cadence.sh script to set up the paths for Cadence flow:
-
-```console
-> source config_cadence.sh
-```
-
-Now we can ensure that Genus works by invoking it:
+First we ensure that Genus works by invoking it:
 
 ```console
 > genus

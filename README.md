@@ -12,6 +12,13 @@ Upon completing the core exercises, you will have the opportunity to extend your
 ## Lab evaluation
 You are required to produce a lab report that documents the actions and experiments described in this guide. Present the results of your experiments using text, screenshots, or any other appropriate media.
 
+## A note on AI
+The recent emergence of advanced language models has provided us with tools capable of performing at a level comparable to that of experienced professionals in many fields, and IC design is no exception. LLMs can solve many, if not most, of the exercises presented in these labs.
+
+However, I would like to encourage you to reflect carefully on the costs and benefits of using LLMs to complete these exercises. The purpose of these labs is to help you learn new concepts and develop practical skills. Outsourcing this learning process to an LLM may leave you with an excellent lab report but little actual understanding of the subject.
+
+Consider carefully whether this is how you want to prepare yourself for the challenges you will face throughout your professional career.
+
 ## Evaluation rubric
 The following breakdown shows how each section of this lab contributes to the overall marks:
 

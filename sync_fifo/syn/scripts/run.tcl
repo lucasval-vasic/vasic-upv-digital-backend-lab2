@@ -26,10 +26,10 @@ set LEF_PATH { \
 }
 
 # AMS 0.35um
-#set LIB_PATH { /cadence_pdk/AMS/AMS_410_ISR15/liberty/c35_1.8V/c35_CORELIB_WC.lib }
+#set LIB_PATH { /eda/AMS/AMS_410_ISR15/liberty/c35_1.8V/c35_CORELIB_WC.lib }
 #set LEF_PATH { \
-#    /cadence_pdk/AMS/AMS_410_ISR15/cds/HK_C35/LEF/c35b4/c35b4.lef \
-#    /cadence_pdk/AMS/AMS_410_ISR15/cds/HK_C35/LEF/c35b4/CORELIB.lef \
+#    /eda/AMS/AMS_410_ISR15/cds/HK_C35/LEF/c35b4/c35b4.lef \
+#    /eda/AMS/AMS_410_ISR15/cds/HK_C35/LEF/c35b4/CORELIB.lef \
 #}
 
 set_db / .information_level 7 
